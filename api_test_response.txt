@@ -1,0 +1,179 @@
+﻿{
+    "learning_path_curator":  {
+                                  "agent":  "LearningPathCurator",
+                                  "recommendations":  [
+                                                          {
+                                                              "id":  "AZ-204",
+                                                              "skills":  [
+                                                                             "API Development",
+                                                                             "Azure Functions",
+                                                                             "Storage"
+                                                                         ],
+                                                              "recommended_hours":  20,
+                                                              "source":  "certification_seed.json",
+                                                              "summary":  "The AZ-204 certification focuses on API development, Azure Functions, and Storage, providing key skills in just 20 hours to advance your Azure development expertise."
+                                                          },
+                                                          {
+                                                              "id":  "AZ-400",
+                                                              "skills":  [
+                                                                             "CI/CD",
+                                                                             "Monitoring",
+                                                                             "GitHub Actions"
+                                                                         ],
+                                                              "recommended_hours":  25,
+                                                              "source":  "certification_seed.json",
+                                                              "summary":  "The AZ-400 certification helps you master CI/CD, Monitoring, and GitHub Actions in 25 hours, equipping you with essential DevOps skills."
+                                                          }
+                                                      ]
+                              },
+    "study_plan_generator":  {
+                                 "agent":  "StudyPlanGenerator",
+                                 "study_plans":  [
+                                                     {
+                                                         "certification":  "AZ-204",
+                                                         "total_hours":  20,
+                                                         "estimated_weeks":  4,
+                                                         "weekly_plan":  [
+                                                                             {
+                                                                                 "week":  1,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "API Development",
+                                                                                                      "Azure Functions"
+                                                                                                  ]
+                                                                             },
+                                                                             {
+                                                                                 "week":  2,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "Azure Functions"
+                                                                                                  ]
+                                                                             },
+                                                                             {
+                                                                                 "week":  3,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "Storage",
+                                                                                                      "API Development"
+                                                                                                  ]
+                                                                             },
+                                                                             {
+                                                                                 "week":  4,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "API Development"
+                                                                                                  ]
+                                                                             }
+                                                                         ]
+                                                     },
+                                                     {
+                                                         "certification":  "AZ-400",
+                                                         "total_hours":  25,
+                                                         "estimated_weeks":  5,
+                                                         "weekly_plan":  [
+                                                                             {
+                                                                                 "week":  1,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "CI/CD",
+                                                                                                      "Monitoring"
+                                                                                                  ]
+                                                                             },
+                                                                             {
+                                                                                 "week":  2,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "Monitoring"
+                                                                                                  ]
+                                                                             },
+                                                                             {
+                                                                                 "week":  3,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "GitHub Actions",
+                                                                                                      "CI/CD"
+                                                                                                  ]
+                                                                             },
+                                                                             {
+                                                                                 "week":  4,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "CI/CD"
+                                                                                                  ]
+                                                                             },
+                                                                             {
+                                                                                 "week":  5,
+                                                                                 "hours":  5,
+                                                                                 "focus_skills":  [
+                                                                                                      "Monitoring",
+                                                                                                      "GitHub Actions"
+                                                                                                  ]
+                                                                             }
+                                                                         ]
+                                                     }
+                                                 ]
+                             },
+    "engagement_agent":  {
+                             "agent":  "EngagementAgent",
+                             "engagement_plans":  [
+                                                      {
+                                                          "employee_id":  "EMP-001",
+                                                          "certification":  "AZ-204",
+                                                          "risk_flag":  "capacity-constrained",
+                                                          "suggested_slot":  "Morning",
+                                                          "reasoning":  "The employee is capacity-constrained because meeting_hours_per_week is 22 and focus_hours_per_week is 10.",
+                                                          "source":  "work_activity.json"
+                                                      },
+                                                      {
+                                                          "employee_id":  "EMP-001",
+                                                          "certification":  "AZ-400",
+                                                          "risk_flag":  "capacity-constrained",
+                                                          "suggested_slot":  "Morning",
+                                                          "reasoning":  "The employee is capacity-constrained because meeting_hours_per_week is 22 and focus_hours_per_week is 10.",
+                                                          "source":  "work_activity.json"
+                                                      }
+                                                  ]
+                         },
+    "assessment_agent":  {
+                             "agent":  "AssessmentAgent",
+                             "assessments":  [
+                                                 {
+                                                     "certification":  "AZ-204",
+                                                     "questions":  [
+                                                                       {
+                                                                           "question":  "According to the AZ-204 guide, what is true about: Azure Functions supports triggers and input/output bindings for event-driven cloud logic.",
+                                                                           "source":  "docs/AZ-204_guide.md"
+                                                                       },
+                                                                       {
+                                                                           "question":  "According to the AZ-204 guide, what is true about: Blob Storage SDK integration is essential for durable file and binary data handling.",
+                                                                           "source":  "docs/AZ-204_guide.md"
+                                                                       }
+                                                                   ]
+                                                 },
+                                                 {
+                                                     "certification":  "AZ-400",
+                                                     "questions":  [
+                                                                       {
+                                                                           "question":  "According to the AZ-400 guide, what is true about: CI/CD pipelines with Azure DevOps or GitHub Actions automate build, test, and deployment workflows.",
+                                                                           "source":  "docs/AZ-400_guide.md"
+                                                                       },
+                                                                       {
+                                                                           "question":  "According to the AZ-400 guide, what is true about: Monitoring and logging with Azure Monitor provide visibility into application health and release performance.",
+                                                                           "source":  "docs/AZ-400_guide.md"
+                                                                       }
+                                                                   ]
+                                                 }
+                                             ]
+                         },
+    "manager_insights":  {
+                             "agent":  "ManagerInsights",
+                             "team_stats":  {
+                                                "pass_rate":  0.667,
+                                                "avg_practice_score":  74.33,
+                                                "at_risk_certs":  [
+                                                                      "AZ-204"
+                                                                  ]
+                                            },
+                             "insight_summary":  "Based on learner performance and the available certification guides, the team pass rate is 67%, the average practice score is 74.33, and the most at-risk certification(s) are AZ-204. Reference guides: AZ-204_guide.md, AZ-400_guide.md."
+                         }
+}

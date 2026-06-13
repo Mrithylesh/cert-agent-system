@@ -1,0 +1,4 @@
+- CI/CD pipelines with Azure DevOps or GitHub Actions automate build, test, and deployment workflows.
+- Monitoring and logging with Azure Monitor provide visibility into application health and release performance.
+- Secure DevOps practices include deployment approvals, artifact management, and automation of infrastructure changes.
+- Integration with GitHub Actions helps deliver repeatable, inspectable deployment stages for cloud solutions.

@@ -1,0 +1,1507 @@
+[
+  {
+    "input": {
+      "topics": [
+        "AZ-204"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-400"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400",
+        "AZ-204"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-400"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "DP-203"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-999"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "SC-100",
+        "AZ-204"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "XYZ-000"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        ""
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-204"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-400",
+        "AZ-204"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "az-204"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        " AZ-204 "
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204"
+      ],
+      "employee_id": "emp-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-400",
+        "DP-203"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-400",
+        "AZ-204",
+        "AZ-400"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "",
+        "AZ-999",
+        "az-204"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "",
+        "AZ-400",
+        "az-204"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "DP-203",
+        "AZ-999"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400",
+        "DP-203",
+        "AZ-400"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "az-204",
+        "az-204",
+        "AZ-400"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400",
+        "az-204"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "",
+        "",
+        "AZ-400",
+        "AZ-204"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "az-204",
+        "DP-203"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "",
+        "AZ-400",
+        "",
+        "DP-203"
+      ],
+      "employee_id": "EMP-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "DP-203"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "",
+        "",
+        "AZ-999"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "az-204",
+        "AZ-204",
+        "AZ-999"
+      ],
+      "employee_id": "emp-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-400",
+        "AZ-999"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        ""
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "DP-203",
+        "AZ-204"
+      ],
+      "employee_id": "emp-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-999",
+        ""
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-400"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "DP-203",
+        "az-204"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400",
+        "AZ-204",
+        "az-204"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "az-204"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400",
+        "AZ-204",
+        "AZ-400",
+        ""
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "",
+        "DP-203",
+        "DP-203",
+        ""
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "az-204"
+      ],
+      "employee_id": "emp-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "",
+        "AZ-204",
+        "AZ-204"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "DP-203"
+      ],
+      "employee_id": "emp-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-999",
+        "AZ-400"
+      ],
+      "employee_id": "emp-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        ""
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "DP-203"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "",
+        "az-204",
+        "DP-203"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "AZ-999",
+        "AZ-400",
+        "az-204"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-999",
+        "DP-203",
+        "",
+        "AZ-999"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        ""
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "az-204",
+        ""
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "az-204",
+        ""
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-204",
+        "",
+        "AZ-204",
+        "AZ-999"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "az-204"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-400",
+        "AZ-204",
+        "AZ-999"
+      ],
+      "employee_id": ""
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "",
+        "",
+        "AZ-204"
+      ],
+      "employee_id": "EMP-002"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "az-204",
+        "DP-203",
+        "az-204"
+      ],
+      "employee_id": "emp-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "DP-203",
+        "az-204",
+        "AZ-400"
+      ],
+      "employee_id": "emp-001"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  },
+  {
+    "input": {
+      "topics": [
+        "AZ-999",
+        "DP-203",
+        "AZ-999"
+      ],
+      "employee_id": "EMP-999"
+    },
+    "status": "success",
+    "error": null,
+    "source_checks": {
+      "learning_path_curator": true,
+      "engagement_agent": true,
+      "assessment_agent": true
+    },
+    "output_keys": [
+      "learning_path_curator",
+      "study_plan_generator",
+      "engagement_agent",
+      "assessment_agent",
+      "manager_insights"
+    ]
+  }
+]

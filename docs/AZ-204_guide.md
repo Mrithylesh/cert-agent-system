@@ -1,0 +1,4 @@
+- Azure Functions supports triggers and input/output bindings for event-driven cloud logic.
+- Blob Storage SDK integration is essential for durable file and binary data handling.
+- API authentication with Azure AD secures service endpoints for managed cloud applications.
+- Use Azure App Service and Function Apps to deploy scalable APIs and serverless workflows.

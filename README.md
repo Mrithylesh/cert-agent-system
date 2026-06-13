@@ -1,7 +1,7 @@
 # Certification Agent System
 
 **Submission for Microsoft Agents League — Battle #2: Reasoning Agents**
-Submitted by Mrithylesh Dhanraj — B.E. Mechanical & Automation Engineering, 2nd Year (Top Student category)
+Submitted by Mrithylesh Dhanraj — B.E. Mechanical & Automation Engineering, 2nd Year
 
 ## Overview
 
